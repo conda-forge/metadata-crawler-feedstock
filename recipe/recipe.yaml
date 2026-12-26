@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "2610.0.0"
-  build_number: 1
+  version: "2612.0.0"
+  build_number: 0
 
 package:
   name: metadata-crawler
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/metadata-crawler/metadata_crawler-${{ version }}.tar.gz
-  sha256: b8215ae2e5140d1d16fac5142274e1c695391785cfd28c6e659eeba452260670
+  sha256: f5cb17aef0ae70aee09cc82ceda92968627a7e27e8ed290041a32729df6a4212
 
 build:
   number: ${{ build_number }}
